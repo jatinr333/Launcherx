@@ -1,0 +1,25 @@
+{
+  "name": "ps5launcher",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "android": "react-native run-android",
+    "start": "react-native start",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-native": "npm:react-native-tvos@0.76.9-0",
+    "react-native-linear-gradient": "^2.8.3",
+    "react-native-reanimated": "^3.16.6",
+    "react-native-sound": "^0.11.2",
+    "react-native-svg": "^15.2.0"
+  },
+  "devDependencies": {
+    "@react-native/babel-preset": "0.76.9",
+    "@react-native/metro-config": "0.76.9"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
